@@ -1,0 +1,35 @@
+body {
+    background-color: hsl(212, 45%, 89%);
+    display: flex;
+    justify-content: center;
+     min-height: 100vh;
+     align-items: center;
+}
+
+.tarjeta{
+    background-color: hsl(0, 0%, 100%);
+    width: 320px;
+    padding: 20px;
+    border-radius: 12px;
+      }
+
+.tarjeta img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.tarjeta h1{
+    font-weight: bold;
+    color: hsl(218, 44%, 22%);
+    font-size: 22px;
+    text-align: center;
+
+}
+
+.tarjeta p{
+    font-weight: normal;
+    color: hsl(216, 15%, 48%);
+    font-size: 15px;
+    text-align: center;
+
+}
